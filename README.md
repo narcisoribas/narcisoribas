@@ -1,6 +1,6 @@
 ### Olá! eu sou o Narciso Ribas 🖐🏿🤝🏿
 
-[![Blog](https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://meupotifolio.com) 
+[![Blog](https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://portifolio-ochre-delta.vercel.app/) 
 [![Linkedln](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/narciso-ribas-b8692219a) 
 
 
