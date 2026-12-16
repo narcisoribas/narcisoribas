@@ -26,9 +26,6 @@
 
 <br/>
 
-<p>🌟 Como um eterno aprendiz, busco constantemente participar de eventos e conferências que me desafiam a evoluir.
-
-💡 Estou entusiasmado para conectar-me e explorar oportunidades de colaboração em seu próximo projeto ou startup. Juntos, podemos criar algo incrível e impulsionar a inovação!</p>
 
 
 
